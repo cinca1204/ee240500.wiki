@@ -15,7 +15,7 @@
 * **Introduction**  
  Web application framework(網路應用框架)，通常簡稱為Web framework，具有提供資料庫存取介面、標準樣板等等功能，有助於減輕網頁開發時，共通性活動的負荷量，因此對於動態網站、網路上的應用程式及網路服務的開發有很大的幫助。從1990年全球資訊網的興起後，動態網頁的需求更加快速地膨脹，光是PHP、ASP等以樣板(Template)為主的程式語言也已經無法滿足較複雜的網頁架構的需求，於是開發團隊引入完整的物件導向觀念和技術，Web framework就誕生了。開發者只要在這套制定好了的規範和慣例下進行開發，事情就能輕鬆許多。  
 而最多人使用的就是Ruby on Rails(官方簡稱為Rails，用以凸顯其與Ruby的不同性)，主要用於開發資料庫網站應用程式，最大的特色在於不需使用大量程式碼就可以完成大部分的功能。  
-django也是一種Web framework，與Ruby on Rails不同的地方在於Ruby on Rails是由Ruby的語法與架構衍伸出的產物，django則是由Python寫成(吉祥物為一隻小馬)，而且注重可插拔性與可重複利用性，但兩者最大的功用同樣都在於開發網站應用程式。
+django也是一種Web framework，與Ruby on Rails不同的地方在於Ruby on Rails是由Ruby的語法與架構衍伸出的產物，django則是由Python寫成(吉祥物為一隻小馬)，而且注重可插拔性與可重複利用性，然而對於初學者來說比較困難而且也比較複雜，所以使用者比Ruby on Rails少一些。但兩者最大的功用同樣都在於開發網站應用程式。
 * **Related parts of our lab**  
  似乎沒有
 * **Questions about the topic or our lab**  
