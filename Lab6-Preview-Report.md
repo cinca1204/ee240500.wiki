@@ -10,4 +10,4 @@
 * **Related parts of our lab**  
  這次的lab我們便是要利用Bitbake來build system，並利用它來檢查dependency tree。熟悉後會搭配SSH進行packages的新增，並在最後為Yocto建立一個custom layer
 * **Questions about the topic or our lab**  
- 我們之前利用NFSbuild的system和這次的有什麼不同？
+ 我們之前利用NFS build的system和這次的有什麼不同？
