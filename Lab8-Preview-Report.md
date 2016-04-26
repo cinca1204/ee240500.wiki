@@ -5,7 +5,7 @@
 
 ### Linux device driver
 * **Introduction**  
- Device driver是kernel中極為重要的部分，依資料傳輸的方法的不同，又可以大致分成三種：character device driver、block device driver和network device driver。character device driver每一次的傳送字元量都不一定相同，block device driver每一次的傳送字元量則是相同的，而兩者都是由硬體傳送，而network device driver的資料則是由網路運送。然而也有人簡單的依是否直接透過實體來取得資料分為physical device driver和virtual device driver兩種。
+ Device driver是kernel中極為重要的部分，依資料傳輸的方法的不同，又可以大致分成三種：character device driver、block device driver和network device driver。character device driver每一次的傳送字元量都不一定相同，block device driver每一次的傳送字元量則是相同的，前兩者都是由硬體傳送資料，而network device driver的資料則是由網路運送。然而也有人簡單的依是否直接透過實體來取得資料分為physical device driver和virtual device driver兩種。
 * **Related parts of our lab**  
  這次的lab我們會使用skull(Simple Character Utility for Loading Localities)這個device driver。先在Linux上進行compile與測試，之後與Nitrogen6X做連結，並再次進行測試。
 * **Questions about the topic or our lab**  
